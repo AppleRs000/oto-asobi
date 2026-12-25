@@ -35,10 +35,14 @@ section.show{display:block}
 #rlist div{border-radius:8px;padding:6px 0;font-size:.85rem;background:#eee}
 #rlist .good{background:#8fd98a}#rlist .early{background:#bfe0ff}#rlist .late{background:#ffd27a}#rlist .miss{background:#ffb0a8}
 #stamps{min-height:1.6em;font-size:1.1rem}
+.home{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:100;text-decoration:none;color:#fff;background:#3d7f6e;border-radius:999px;padding:8px 16px;font-size:1rem;font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+main{padding-bottom:80px!important}
+@media print{.home{display:none}}
 </style>
 </head>
 <body>
 <main>
+<a class="home" href="https://applers000.github.io/all-site/">🍎にもどる</a>
 <h1>🥁 音で楽しもう</h1>
 <div id="stamps"></div>
 <nav><button class="on" data-t="rhy">リズムたたき</button><button data-t="oto">音当て</button><button data-t="mane">まねっこ</button><button data-t="hl">高い・低い</button><button data-t="make">リズム作り</button><button data-t="kiki">リズム聞き当て</button></nav>
